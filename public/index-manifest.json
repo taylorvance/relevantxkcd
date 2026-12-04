@@ -1,25 +1,25 @@
 {
   "schema": "index-manifest@1",
-  "buildId": "20261203T071601-3332-4be49ff6",
-  "generatedAt": "2026-12-03T07:16:01.000Z",
+  "buildId": "20261204T075543-3332-cb3c6d9e",
+  "generatedAt": "2026-12-04T07:55:43.707Z",
   "corpus": {
     "latestNum": 3332,
     "recordCount": 3331,
-    "contentHash": "sha256-4be49ff6f5d0b43f6479cc2d3f5a56ab8db5715fc740867e4afd7a060bf0f9f9",
+    "contentHash": "sha256-cb3c6d9ef7da41cc2c536465947ec71ff4fe6113a8946255b71d9311d78f5060",
     "numsHash": "sha256-ea4e79651870990b116eb10621c5c1621d31a9eca9f5ce80b2c95b65614334e5"
   },
   "assets": {
     "search": {
       "schema": "comic-record-array@1",
       "url": "/search-index.json",
-      "sha256": "sha256-4be49ff6f5d0b43f6479cc2d3f5a56ab8db5715fc740867e4afd7a060bf0f9f9",
+      "sha256": "sha256-cb3c6d9ef7da41cc2c536465947ec71ff4fe6113a8946255b71d9311d78f5060",
       "bytes": 6072915,
       "recordCount": 3331
     },
     "semantic": {
       "schema": "semantic-index@1",
       "url": "/semantic-index.json",
-      "sha256": "sha256-75bb00b8cf8894026437997ad3d3a1dd4e424d22dfb837ffc57ac8fdfa1b7afc",
+      "sha256": "sha256-e08fd4d543ef540a1463411cfa8fd7ce45cc3ca05ced8640bf38b51a6a7a27d2",
       "bytes": 1967620,
       "recordCount": 3331,
       "numsHash": "sha256-ea4e79651870990b116eb10621c5c1621d31a9eca9f5ce80b2c95b65614334e5",
